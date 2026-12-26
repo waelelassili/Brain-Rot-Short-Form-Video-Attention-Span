@@ -22,3 +22,6 @@ The dataset contains 9,000 participants and 19 columns covering digital habits, 
 - Correlation analysis
 - Data visualization
 - Comparison of cognitive performance across categories
+
+## Source
+https://www.kaggle.com/datasets/samartalwar/brain-rot-short-form-video-and-attention-span
